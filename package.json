@@ -48,6 +48,6 @@
   ],
   "dependencies": {
     "algebrite": "1.4.0",
-    "mathjs": "15.2.0"
+    "mathjs": "15.3.0"
   }
 }
